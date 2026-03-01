@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    
+    <style>
+      * {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Nunito;
+  background-color: #FAD59A;
+  margin: 0;
+}
+
+h1 {
+  font-family: Google Sans;
+  font-size: 50px;
+  text-align: center;
+  color: #704705;                
+  margin: 60px;
+}
+  
+  .container {
+  display: flex;
+    gap: 60px;
+  justify-content: center;
+    align-items: center;
+    margin: 40px auto;
+    max-width: 1000px;
+    flex-wrap: wrap;
+  }
+
+.item {
+  width: 300px;
+  min-height: 250px;
+  padding: 18px;
+  background-color: white;
+  justify-content: center;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  flex: 0 0 320px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image-box {
+  padding: 0;
+  background: none;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 40px;
+  display: block;
+}
+
+.image-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+  
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+}
+
+.text-box {
+  padding: 20px;
+  background-color: white;
+  align-items: flex-start;
+  justify-context: center;
+}
+
+.text-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+    </style>
+    
+  </head>
+  <body>
+        <h1>Der Jaguar</h1>  
+    
+    <div class="container">
+       <div class="item text-box">Der Jaguar ist die größte Katze Amerikas und nach Tiger und Löwe eine der stärksten Katzen der Welt. Er lebt vor allem in dichten Regenwäldern, aber auch in Feuchtgebieten, Savannen und entlang von Flüssen in Mittel- und Südamerika, insbesondere im Amazonasgebiet und im Pantanal.</div>
+       <div class="item image-box"><img src="https://i.pinimg.com/736x/51/76/21/51762123f78d0cbcfc50727bbc3bb7b4.jpg"></div>
+    </div>
+    
+    <div class="container">
+       <div class="item text-box">Jaguare sind Einzelgänger, die vor allem nachts auf die Jagd gehen. Sie fressen eine Vielzahl von Tieren, darunter Hirsche, Wildschweine, Fische und sogar Kaimane. Sie sind ausgezeichnete Schwimmer und nutzen oft Flüsse und Sümpfe, um Beute zu fangen oder sich vor Feinden zu schützen.</div>
+       <div class="item text-box">Eine besondere Fähigkeit des Jaguars ist sein extrem starker Biss, der es ihm ermöglicht, sogar Schildkrötenpanzer und Knochen zu durchbeißen. Dieses Merkmal unterscheidet ihn von allen anderen Katzenarten.</div>
+    </div>
+
+       <div class="container">
+       <div class="item image-box"><img src="https://i.pinimg.com/736x/70/4d/76/704d76ef1d950c390ebecc4af9679599.jpg"></div>
+       <div class="item text-box">Der Jaguar hat ein auffälliges gelblich-braunes Fell mit schwarzen Rosetten, die ihm helfen, sich im Dschungel zu tarnen. Erwachsene Tiere können zwischen 45 und 120 Kilogramm wiegen und eine Körperlänge von 1,5 bis 2,5 Metern erreichen, ohne den Schwanz mitzurechnen.</div>
+    </div>
+   
+
+  </body>
+</html>
